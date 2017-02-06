@@ -2,10 +2,13 @@ Plan i program za sys linux admina: (PROTOTIP)
 
 ### Instalacija linuxa
 ### Razumijevanje sistema, foldera i sistemskih procesa:
+#### Određivanje i konfiguracija hardverskih postavki
 
-* https://jadi.gitbooks.io/lpic1/content/1011_determine_and_configure_hardware_settings.html
+* 101.1 https://jadi.gitbooks.io/lpic1/content/1011_determine_and_configure_hardware_settings.html
 
-* https://jadi.gitbooks.io/lpic1/content/1021_design_hard_disk_layout.html
+#### Dizajniranje šeme particija na hard disku
+
+* 102.1 https://jadi.gitbooks.io/lpic1/content/1021_design_hard_disk_layout.html
 
 ### Konfiguracija i odrzavanje sistema:
 

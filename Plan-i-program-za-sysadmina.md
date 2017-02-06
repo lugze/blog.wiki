@@ -9,7 +9,7 @@ Plan i program za sys linux admina: (PROTOTIP)
 
 #### Dizajniranje šeme particija na hard disku
 
-* 102.1 https://jadi.gitbooks.io/lpic1/content/1021_design_hard_disk_layout.html
+* [102.1. Design hard disk layout](https://jadi.gitbooks.io/lpic1/content/1021_design_hard_disk_layout.html)
 
 ### Konfiguracija i odrzavanje sistema:
 

@@ -4,7 +4,7 @@ Plan i program za sys linux admina: (PROTOTIP)
 ### Razumijevanje sistema, foldera i sistemskih procesa:
 #### Određivanje i konfiguracija hardverskih postavki
 
-* 101.1 https://jadi.gitbooks.io/lpic1/content/1011_determine_and_configure_hardware_settings.html
+* [101.1 Determine and configure hardware settings](https://jadi.gitbooks.io/lpic1/content/1011_determine_and_configure_hardware_settings.html)
 * [Uvod u /proc](http://lugze.org/linux/2017/02/04/uvod-u-proc-file-sistem.html)
 
 #### Dizajniranje šeme particija na hard disku

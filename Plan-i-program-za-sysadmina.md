@@ -6,9 +6,9 @@ Plan i program za sys linux admina: (PROTOTIP)
 
 * [101.1 Determine and configure hardware settings](https://jadi.gitbooks.io/lpic1/content/1011_determine_and_configure_hardware_settings.html)
  * Uvod u /sys
-* [Uvod u /proc](http://lugze.org/linux/2017/02/04/uvod-u-proc-file-sistem.html)
-* Uvod u /dev
-* [Kako saznati ukupnu kolicinu te trenutni potrosnju RAM memorije](http://lugze.org/linux/nedim/2017/01/28/kako-prikazati-trenutnu-potrosnju-ram-memorije-u-Linuxu.html)
+ * [Uvod u /proc](http://lugze.org/linux/2017/02/04/uvod-u-proc-file-sistem.html)
+ * Uvod u /dev
+ * [Kako saznati ukupnu kolicinu te trenutni potrosnju RAM memorije](http://lugze.org/linux/nedim/2017/01/28/kako-prikazati-trenutnu-potrosnju-ram-memorije-u-Linuxu.html)
 
 #### Dizajniranje šeme particija na hard disku
 

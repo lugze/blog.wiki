@@ -16,26 +16,44 @@ Plan i program za sys linux admina: (PROTOTIP)
 
 ### Konfiguracija i odrzavanje sistema:
 
-* https://jadi.gitbooks.io/lpic1/content/1024_use_debian_package_management.html
-* https://jadi.gitbooks.io/lpic1/content/1031_work_on_the_command_line.html
-* https://jadi.gitbooks.io/lpic1/content/1032_process_text_streams_using_filters.html
-* https://jadi.gitbooks.io/lpic1/content/1033_perform_basic_file_management.html
-* https://jadi.gitbooks.io/lpic1/content/1035_create,_monitor_and_kill_processes.html
-* https://jadi.gitbooks.io/lpic1/content/1037_search_text_files_using_regular_expressions.html
-* https://jadi.gitbooks.io/lpic1/content/1038_perform_basic_file_editing_operations_using_vi.html (zamijeniti sa nano)
+#### 102
+(https://jadi.gitbooks.io/lpic1/content/1024_use_debian_package_management.html
+
+
+#### 103
+(https://jadi.gitbooks.io/lpic1/content/1031_work_on_the_command_line.html
+(https://jadi.gitbooks.io/lpic1/content/1032_process_text_streams_using_filters.html
+(https://jadi.gitbooks.io/lpic1/content/1033_perform_basic_file_management.html
+(https://jadi.gitbooks.io/lpic1/content/1035_create,_monitor_and_kill_processes.html
+(https://jadi.gitbooks.io/lpic1/content/1037_search_text_files_using_regular_expressions.html
+(https://jadi.gitbooks.io/lpic1/content/1038_perform_basic_file_editing_operations_using_vi.html (zamijeniti sa nano)
+
+#### 104
+
 * https://jadi.gitbooks.io/lpic1/content/1043_control_mounting_and_unmounting_of_filesystems.html
 * https://jadi.gitbooks.io/lpic1/content/1045_manage_file_permissions_and_ownership.html
 * https://jadi.gitbooks.io/lpic1/content/1046_create_and_change_hard_&_symbolic_links.html
+
+#### 105
 * https://jadi.gitbooks.io/lpic1/content/1052_customize_or_write_simple_scripts.html
-* https://jadi.gitbooks.io/lpic1/content/1053_sql_data_management.html 
+* https://jadi.gitbooks.io/lpic1/content/1053_sql_data_management.html
+
+#### 107
 * https://jadi.gitbooks.io/lpic1/content/1071_manage_user_and_group_accounts_and_related_system_files.html 
 * https://jadi.gitbooks.io/lpic1/content/1072_automate_system_administration_tasks_by_scheduling_jobs.html
+
+#### 108
 * https://jadi.gitbooks.io/lpic1/content/1082_system_logging.html
 * https://jadi.gitbooks.io/lpic1/content/1083_mail_transfer_agent_mta_basics.html
+
+#### 109
 * https://jadi.gitbooks.io/lpic1/content/1091_fundamentals_of_internet_protocols.html
 * https://jadi.gitbooks.io/lpic1/content/1092_basic_network_configuration.html
 * https://jadi.gitbooks.io/lpic1/content/1093_basic_network_troubleshooting.html
 * https://jadi.gitbooks.io/lpic1/content/1094_configure_client_side_dns.html
+
+#### 110
+
 * https://jadi.gitbooks.io/lpic1/content/1101_perform_security_administration_tasks.html
 * https://jadi.gitbooks.io/lpic1/content/1102_setup_host_security.html
 * https://jadi.gitbooks.io/lpic1/content/1103_securing_data_with_encryption.html

@@ -9,7 +9,7 @@ Plan i program za sys linux admina: (PROTOTIP)
  * [Uvod u /proc](http://lugze.org/linux/2017/uvod-u-proc-file-sistem.html)
  * Uvod u /dev
  * [Kako saznati ukupnu kolicinu te trenutni potrosnju RAM memorije](http://lugze.org/linux/nedim/2017/kako-prikazati-trenutnu-potrosnju-ram-memorije-u-Linuxu.html)
-* [Viewing BIOS-related information in Linux](https://en.wikibooks.org/wiki/LPI_Linux_Certification/Configure_Fundamental_BIOS_Settings#Viewing_BIOS-related_information_in_Linux)
+ * [Viewing BIOS-related information in Linux](https://en.wikibooks.org/wiki/LPI_Linux_Certification/Configure_Fundamental_BIOS_Settings#Viewing_BIOS-related_information_in_Linux)
 
 #### Dizajniranje šeme particija na hard disku
 

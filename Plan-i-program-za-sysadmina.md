@@ -17,16 +17,17 @@ Plan i program za sys linux admina: (PROTOTIP)
 ### Konfiguracija i odrzavanje sistema:
 
 #### 102
-* [](https://jadi.gitbooks.io/lpic1/content/1024_use_debian_package_management.html)
+* [use_debian_package_management](https://jadi.gitbooks.io/lpic1/content/1024_use_debian_package_management.html)
 
 
 #### 103
-* [](https://jadi.gitbooks.io/lpic1/content/1031_work_on_the_command_line.html)
-* [](https://jadi.gitbooks.io/lpic1/content/1032_process_text_streams_using_filters.html)
-* [](https://jadi.gitbooks.io/lpic1/content/1033_perform_basic_file_management.html)
-* [](https://jadi.gitbooks.io/lpic1/content/1035_create,_monitor_and_kill_processes.html)
-* [](https://jadi.gitbooks.io/lpic1/content/1037_search_text_files_using_regular_expressions.html)
-* [](https://jadi.gitbooks.io/lpic1/content/1038_perform_basic_file_editing_operations_using_vi.html) (zamijeniti sa nano)
+* [work_on_the_command_line](https://jadi.gitbooks.io/lpic1/content/1031_work_on_the_command_line.html)
+* [process_text_streams_using_filters](https://jadi.gitbooks.io/lpic1/content/1032_process_text_streams_using_filters.html)
+* [perform_basic_file_management](https://jadi.gitbooks.io/lpic1/content/1033_perform_basic_file_management.html)
+* [create,_monitor_and_kill_processes](https://jadi.gitbooks.io/lpic1/content/1035_create,_monitor_and_kill_processes.html)
+* [search_text_files_using_regular_expressions](https://jadi.gitbooks.io/lpic1/content/1037_search_text_files_using_regular_expressions.html)
+* [perform_basic_file_editing_operations_using_vi](https://jadi.gitbooks.io/lpic1/content/1038_perform_basic_file_editing_operations_using_vi.html) 
+* [Napraviti pored vi i neki tutorial za nano](zamijeniti sa nano)
 
 #### 104
 
